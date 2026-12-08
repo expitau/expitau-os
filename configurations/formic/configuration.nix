@@ -178,7 +178,10 @@ in
   };
 
   ### 4 - Nvidia
-  services.xserver.videoDrivers = [ "modesetting" "nvidia" ];
+  services.xserver.videoDrivers = [
+    "modesetting"
+    "nvidia"
+  ];
   hardware.graphics.enable = true;
   hardware.nvidia = {
     # Modesetting is required.
